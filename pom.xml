@@ -13,7 +13,7 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<name>spring-boot-bug-hunt</name>
 	<description>Spring Boot debug practice project with intentional bugs. Find and fix them.</description>
-	<url>https://github.com/{{GITHUB_USER}}/spring-boot-bug-hunt</url>
+	<url>https://github.com/eulerex/spring-boot-bug-hunt</url>
 	<licenses>
 		<license>
 			<name>MIT License</name>
@@ -22,14 +22,14 @@
 	</licenses>
 	<developers>
 		<developer>
-			<name>{{YOUR_NAME}}</name>
-			<email>{{YOUR_EMAIL}}</email>
+			<name>eulerex</name>
+			<email>czhang4@my.hpu.edu</email>
 		</developer>
 	</developers>
 	<scm>
-		<connection>scm:git:git://github.com/{{GITHUB_USER}}/spring-boot-bug-hunt.git</connection>
-		<developerConnection>scm:git:ssh://github.com:{{GITHUB_USER}}/spring-boot-bug-hunt.git</developerConnection>
-		<url>https://github.com/{{GITHUB_USER}}/spring-boot-bug-hunt</url>
+		<connection>scm:git:git://github.com/eulerex/spring-boot-bug-hunt.git</connection>
+		<developerConnection>scm:git:ssh://github.com:eulerex/spring-boot-bug-hunt.git</developerConnection>
+		<url>https://github.com/eulerex/spring-boot-bug-hunt</url>
 	</scm>
 	<properties>
 		<java.version>17</java.version>
