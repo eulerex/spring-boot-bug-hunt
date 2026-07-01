@@ -1,6 +1,6 @@
-# task-manager — Spring Boot Debug 练习
+# spring-boot-bug-hunt
 
-一个"故意坏掉"的 Spring Boot + JPA CRUD 项目。里面埋了 **9 个** 常见 bug，覆盖启动/持久化/REST/校验/事务/性能/CORS 等主题。适合练习：
+一个"故意坏掉"的 Spring Boot + JPA 任务管理器。里面埋了 **9 个** 常见 bug，覆盖启动/持久化/REST/校验/事务/性能/CORS 等主题。适合练习：
 
 - 看错误堆栈定位问题
 - 熟悉 Spring Boot 常见坑
@@ -66,6 +66,8 @@ git checkout solutions   # 修好版 + SOLUTIONS.md 详解
 假设你会：Spring Boot 基础、`@RestController`/`@Service`/`@Repository`、JPA 常见注解、Maven。不假设你会：Spring 事务传播、JPA fetch 策略、CORS 细节——这些正是要通过练习掌握的。
 
 ## 项目结构
+
+代码里业务实体叫 `Task`，所以 Java 包保留 `com.cue.taskmanager`——仓库名和业务实体是两回事。
 
 ```
 src/main/java/com/cue/taskmanager/
